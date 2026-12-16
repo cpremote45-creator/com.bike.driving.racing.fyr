@@ -1,18 +1,34 @@
 {
   "apps": [
+ 
     {
-      "name": "Superhero Car Racing OL",
-      "packageName": "com.dts.open.world.fight.brainrot",
-      "targetAsin": "B0GFF6GCKY",
-      "storeUrl": "https://www.amazon.com/Superhero-Mega-Stunt-Racing-Games/dp/B0GFF6GCKY",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
-    },
+      "name": "Puppy Sort",
+      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
+      "targetAsin": "B0HPFF8K4J",
+      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827078/Puppy_sort_V4.mp4"
+    }, 
+     {
+      "name": "Football",
+      "packageName": "com.aqmamz.football.soccer.match",
+      "targetAsin": "B0HN257HRX",
+      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794826233/V1.mp4"
+    }, 
     {
-      "name": "Midnight Car Racing OL",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+      "name": "Puppy Sort",
+      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
+      "targetAsin": "B0HPFF8K4J",
+      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827081/Puppy_sort_V2.mp4"
+    }, 
+     {
+      "name": "Football",
+      "packageName": "com.aqmamz.football.soccer.match",
+      "targetAsin": "B0HN257HRX",
+      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827011/V2.mp4"
     }
+    
   ]
 }
