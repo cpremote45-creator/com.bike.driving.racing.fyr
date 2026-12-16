@@ -2,33 +2,47 @@
   "apps": [
  
     {
-      "name": "Puppy Sort",
-      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
-      "targetAsin": "B0HPFF8K4J",
-      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
-      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827078/Puppy_sort_V4.mp4"
-    }, 
-     {
-      "name": "Football",
-      "packageName": "com.aqmamz.football.soccer.match",
-      "targetAsin": "B0HN257HRX",
-      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
-      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794826233/V1.mp4"
-    }, 
+      "name": "AirPlane Simulator",
+      "packageName": "com.ikk.flight.pilot.airplane.games",
+      "targetAsin": "B0BFQPLZS1",
+      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
+      "rewardedVideoURL": "https://files.catbox.moe/mxgsjt.mp4"
+    },
+  
     {
-      "name": "Puppy Sort",
-      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
-      "targetAsin": "B0HPFF8K4J",
-      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
-      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827081/Puppy_sort_V2.mp4"
-    }, 
+      "name": "Worm Clash",
+      "packageName": "com.worm.snake.clah.mm",
+      "targetAsin": "B0GYPZJ4R2",
+      "storeUrl": "https://www.amazon.com/Clash-Battle-Arena-Survive-Ultimate/dp/B0GYPZJ4R2",
+      "rewardedVideoURL": "https://files.catbox.moe/9986hg.mp4"
+    },
+    {
+      "name": "Dino Hunting",
+      "packageName": "com.dino.family.simulator.hunt",
+      "targetAsin": "B0GHNNSRLC",
+      "storeUrl": "https://www.amazon.com/Hunting-Family-Simulator-Dinosaur-world/dp/B0GHNNSRLC",
+      "rewardedVideoURL": "https://files.catbox.moe/lzm1lb.mp4"
+    },
      {
-      "name": "Football",
-      "packageName": "com.aqmamz.football.soccer.match",
-      "targetAsin": "B0HN257HRX",
-      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
-      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827011/V2.mp4"
+      "name": "Worm Clash",
+      "packageName": "com.worm.snake.clah.mm",
+      "targetAsin": "B0GYPZJ4R2",
+      "storeUrl": "https://www.amazon.com/Clash-Battle-Arena-Survive-Ultimate/dp/B0GYPZJ4R2",
+      "rewardedVideoURL": "https://files.catbox.moe/zms12c.mp4"
+    },
+    {
+      "name": "AirPlane Simulator",
+      "packageName": "com.ikk.flight.pilot.airplane.games",
+      "targetAsin": "B0BFQPLZS1",
+      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
+      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
+    },
+  {
+      "name": "Dino Hunting",
+      "packageName": "com.dino.family.simulator.hunt",
+      "targetAsin": "B0GHNNSRLC",
+      "storeUrl": "https://www.amazon.com/Hunting-Family-Simulator-Dinosaur-world/dp/B0GHNNSRLC",
+      "rewardedVideoURL": "https://files.catbox.moe/zapmbp.mp4"
     }
-    
   ]
 }
